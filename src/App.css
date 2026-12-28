@@ -1,0 +1,315 @@
+* {
+  box-sizing: border-box;
+}
+
+.app-container {
+  min-height: 100vh;
+  background: #f3f6fb;
+  color: #263445;
+}
+
+.app-header {
+  background: #263b55;
+  color: white;
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.app-header h1 {
+  margin: 0;
+}
+
+.app-header p {
+  margin: 6px 0 0;
+}
+
+.logout-button {
+  background: #e76f51;
+  color: white;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+main {
+  width: 90%;
+  max-width: 1100px;
+  margin: 35px auto;
+}
+
+.game-card,
+.score-history {
+  background: white;
+  padding: 30px;
+  margin-bottom: 30px;
+  border-radius: 14px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+.game-card > h2,
+.score-history h2 {
+  text-align: center;
+  color: #263b55;
+}
+
+.instructions {
+  text-align: center;
+  color: #667085;
+}
+
+.game-top {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 35px;
+  margin: 25px 0;
+}
+
+.drawing-section canvas {
+  display: block;
+  max-width: 100%;
+}
+
+.hint-section {
+  max-width: 350px;
+  line-height: 1.7;
+  background: #f3f6fb;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.hint-section h3 {
+  margin-top: 0;
+}
+
+.game-information {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+.word-display {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 30px 0;
+}
+
+.letter-box {
+  width: 42px;
+  height: 50px;
+  border-bottom: 4px solid #263b55;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  font-weight: bold;
+  color: #263b55;
+}
+
+.keyboard {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 9px;
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+.key {
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 7px;
+  background: #263b55;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.key:hover:not(:disabled) {
+  background: #3d6087;
+}
+
+.key:disabled {
+  background: #cbd5e1;
+  color: #64748b;
+  cursor: not-allowed;
+}
+
+.word-form {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.word-form input,
+.login-box input {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 16px;
+}
+
+.word-form input {
+  width: 220px;
+  margin-right: 10px;
+}
+
+.word-form button,
+.result-section button,
+.login-box button {
+  padding: 12px 20px;
+  background: #263b55;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.game-message {
+  text-align: center;
+  color: #e76f51;
+  font-weight: bold;
+}
+
+.result-section {
+  text-align: center;
+  margin: 35px 0;
+  padding: 25px;
+  background: #f3f6fb;
+  border-radius: 10px;
+}
+
+.win-text {
+  color: #219653;
+}
+
+.loss-text {
+  color: #d64545;
+}
+
+.result-section button {
+  margin-top: 10px;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+.score-history table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  min-width: 650px;
+}
+
+.score-history th,
+.score-history td {
+  border: 1px solid #e2e8f0;
+  padding: 12px;
+  text-align: center;
+}
+
+.score-history th {
+  background: #263b55;
+  color: white;
+}
+
+.score-history tr:nth-child(even) {
+  background: #f3f6fb;
+}
+
+.score-history > p {
+  text-align: center;
+  color: #667085;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #667085;
+}
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #263b55;
+  padding: 20px;
+}
+
+.login-box {
+  width: 100%;
+  max-width: 400px;
+  padding: 40px;
+  background: white;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.login-box h1 {
+  color: #263b55;
+}
+
+.login-box p {
+  color: #667085;
+  line-height: 1.6;
+}
+
+.login-box input {
+  width: 100%;
+  margin: 15px 0;
+}
+
+.login-box button {
+  width: 100%;
+}
+
+.loading {
+  text-align: center;
+  padding: 30px;
+}
+
+@media (max-width: 600px) {
+  .app-header {
+    padding: 18px;
+  }
+
+  main {
+    width: 94%;
+  }
+
+  .game-card,
+  .score-history {
+    padding: 18px;
+  }
+
+  .game-information {
+    gap: 5px;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .word-form input {
+    width: 100%;
+    margin: 0 0 10px;
+  }
+
+  .word-form button {
+    width: 100%;
+  }
+
+  .letter-box {
+    width: 32px;
+    height: 42px;
+  }
+}
